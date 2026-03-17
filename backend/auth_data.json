@@ -1,0 +1,250 @@
+{
+  "users": {
+    "testuser": {
+      "password_hash": "13d249f2cb4127b40cfa757866850278793f814ded3c587fe5889e889a7a9f6c",
+      "created_at": 1773507813.7481825
+    },
+    "hellomyguy": {
+      "password_hash": "4c26991843b5498e99ef26e6cf45c4eecd9e6890436f619054aaa8790b35967c",
+      "created_at": 1773507909.0471928
+    },
+    "hdygytgd": {
+      "password_hash": "e2b57f03e6ceea5a9fb2b30c06ca230e8267fc3f912439f3fd8fc17fb6c7464c",
+      "created_at": 1773508026.5256996
+    },
+    "ggg": {
+      "password_hash": "45d25abffe8c792d74d30346429b5bc244b815eeb378a9c38395f7a466cf6894",
+      "created_at": 1773520332.141985
+    }
+  },
+  "project_history": {
+    "testuser": [],
+    "hellomyguy": [
+      {
+        "project_id": "b9345a3e",
+        "name": "My Fortnite Edit",
+        "status": "error",
+        "created_at": 1773519096.3473635,
+        "progress": 28,
+        "output_path": null
+      },
+      {
+        "project_id": "faa4a702",
+        "name": "My Fortnite Edit",
+        "status": "style_ready",
+        "created_at": 1773518374.3888044,
+        "progress": 100,
+        "output_path": null
+      },
+      {
+        "project_id": "ae37ac09",
+        "name": "My Fortnite Edit",
+        "status": "error",
+        "created_at": 1773516768.9601054,
+        "progress": 100,
+        "output_path": null
+      },
+      {
+        "project_id": "16f516f0",
+        "name": "My Fortnite Edit",
+        "status": "style_ready",
+        "created_at": 1773515234.7882004,
+        "progress": 100,
+        "output_path": null
+      }
+    ],
+    "hdygytgd": [],
+    "ggg": [
+      {
+        "project_id": "6b0f41da",
+        "name": "My Fortnite Edit",
+        "status": "created",
+        "created_at": 1773773469.5439663,
+        "progress": 0.0,
+        "output_path": null
+      },
+      {
+        "project_id": "8ddaaf97",
+        "name": "VTS Fortnite Short Edit",
+        "status": "done",
+        "created_at": 1773566348.6099355,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_cdad9d83.avi"
+      },
+      {
+        "project_id": "c1c05c58",
+        "name": "My Fortnite Edit",
+        "status": "created",
+        "created_at": 1773564841.8168235,
+        "progress": 0.0,
+        "output_path": null
+      },
+      {
+        "project_id": "8defb4fe",
+        "name": "Copilot QA Project 3",
+        "status": "done",
+        "created_at": 1773563987.9147058,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_4e907956.avi"
+      },
+      {
+        "project_id": "1bb276da",
+        "name": "Copilot QA Project 2",
+        "status": "done",
+        "created_at": 1773563913.083879,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_3fbb7e61.avi"
+      },
+      {
+        "project_id": "9de81c2f",
+        "name": "Copilot QA Project",
+        "status": "done",
+        "created_at": 1773562742.8883402,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_e14b1564.avi"
+      },
+      {
+        "project_id": "e1b4979b",
+        "name": "My Fortnite Edit",
+        "status": "done",
+        "created_at": 1773524204.4919174,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_860692f2.avi"
+      },
+      {
+        "project_id": "edb4fbde",
+        "name": "My Fortnite Edit",
+        "status": "created",
+        "created_at": 1773524131.4847918,
+        "progress": 0.0,
+        "output_path": null
+      },
+      {
+        "project_id": "c9b97179",
+        "name": "My Fortnite Edit",
+        "status": "done",
+        "created_at": 1773521956.820611,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_e86283e3.avi"
+      },
+      {
+        "project_id": "d93cfa35",
+        "name": "My Fortnite Edit",
+        "status": "done",
+        "created_at": 1773521557.249217,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_84e5c9f6.avi"
+      },
+      {
+        "project_id": "682ed648",
+        "name": "My Fortnite Edit",
+        "status": "done",
+        "created_at": 1773520405.187632,
+        "progress": 100,
+        "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_47191ab1.avi"
+      }
+    ]
+  },
+  "project_snapshots": {
+    "1bb276da": {
+      "project_id": "1bb276da",
+      "owner_username": "ggg",
+      "name": "Copilot QA Project 2",
+      "status": "done",
+      "created_at": 1773563913.083879,
+      "style_video_paths": [
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\1bb276da_style_0.mp4",
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\1bb276da_style_1.mp4",
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\1bb276da_style_2.mp4"
+      ],
+      "raw_footage_paths": [
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\raw_footage\\1bb276da_raw_0.mp4"
+      ],
+      "raw_footage_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\raw_footage\\1bb276da_raw_0.mp4",
+      "music_path": null,
+      "custom_instructions": null,
+      "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_3fbb7e61.avi",
+      "progress": 100,
+      "progress_message": "Edit complete!",
+      "error_message": ""
+    },
+    "8defb4fe": {
+      "project_id": "8defb4fe",
+      "owner_username": "ggg",
+      "name": "Copilot QA Project 3",
+      "status": "done",
+      "created_at": 1773563987.9147058,
+      "style_video_paths": [
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\8defb4fe_style_0.mp4",
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\8defb4fe_style_1.mp4",
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\8defb4fe_style_2.mp4"
+      ],
+      "raw_footage_paths": [
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\raw_footage\\8defb4fe_raw_0.mp4"
+      ],
+      "raw_footage_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\raw_footage\\8defb4fe_raw_0.mp4",
+      "music_path": null,
+      "custom_instructions": null,
+      "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_4e907956.avi",
+      "progress": 100,
+      "progress_message": "Edit complete!",
+      "error_message": ""
+    },
+    "c1c05c58": {
+      "project_id": "c1c05c58",
+      "owner_username": "ggg",
+      "name": "My Fortnite Edit",
+      "status": "created",
+      "created_at": 1773564841.8168235,
+      "style_video_paths": [
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\c1c05c58_style_0.mp4"
+      ],
+      "raw_footage_paths": [],
+      "raw_footage_path": null,
+      "music_path": null,
+      "custom_instructions": null,
+      "output_path": null,
+      "progress": 0.0,
+      "progress_message": "",
+      "error_message": ""
+    },
+    "8ddaaf97": {
+      "project_id": "8ddaaf97",
+      "owner_username": "ggg",
+      "name": "VTS Fortnite Short Edit",
+      "status": "done",
+      "created_at": 1773566348.6099355,
+      "style_video_paths": [
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\8ddaaf97_style_0.mp4",
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\8ddaaf97_style_1.mp4",
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\style_videos\\8ddaaf97_style_2.mp4"
+      ],
+      "raw_footage_paths": [
+        "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\raw_footage\\8ddaaf97_raw_0.mp4"
+      ],
+      "raw_footage_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\uploads\\raw_footage\\8ddaaf97_raw_0.mp4",
+      "music_path": null,
+      "custom_instructions": null,
+      "output_path": "C:\\Users\\Lenovo\\FortniteAIEditor\\backend\\outputs\\edit_cdad9d83.avi",
+      "progress": 100,
+      "progress_message": "Edit complete!",
+      "error_message": ""
+    },
+    "6b0f41da": {
+      "project_id": "6b0f41da",
+      "owner_username": "ggg",
+      "name": "My Fortnite Edit",
+      "status": "created",
+      "created_at": 1773773469.5439663,
+      "style_video_paths": [],
+      "raw_footage_paths": [],
+      "raw_footage_path": null,
+      "music_path": null,
+      "custom_instructions": null,
+      "output_path": null,
+      "progress": 0.0,
+      "progress_message": "",
+      "error_message": ""
+    }
+  }
+}

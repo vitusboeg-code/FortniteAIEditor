@@ -1,0 +1,33 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="128" y1="0" x2="128" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67C1FF"/>
+      <stop offset="0.55" stop-color="#6D63FF"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="blast" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(132 120) rotate(90) scale(56)">
+      <stop offset="0" stop-color="#FFD34D"/>
+      <stop offset="0.55" stop-color="#FF8A00" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF4D00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="256" height="256" rx="24" fill="url(#sky)"/>
+
+  <ellipse cx="128" cy="212" rx="140" ry="42" fill="#1A1A3E" fill-opacity="0.75"/>
+
+  <circle cx="132" cy="120" r="56" fill="url(#blast)"/>
+
+  <path d="M75 178L93 138L108 148L122 122L136 127L129 157L118 181H75Z" fill="#0B1026"/>
+  <path d="M181 178L164 137L148 146L134 121L120 127L128 156L139 181H181Z" fill="#101735"/>
+
+  <rect x="103" y="110" width="52" height="8" rx="3" transform="rotate(16 103 110)" fill="#D1D5DB"/>
+  <rect x="98" y="123" width="45" height="7" rx="3" transform="rotate(-12 98 123)" fill="#E5E7EB"/>
+
+  <path d="M121 132L133 109L145 132L170 137L152 154L156 178L133 166L110 178L114 154L96 137L121 132Z" fill="#FFE27A" fill-opacity="0.88"/>
+
+  <circle cx="74" cy="78" r="2.8" fill="#F8FAFC" fill-opacity="0.9"/>
+  <circle cx="59" cy="95" r="1.9" fill="#F8FAFC" fill-opacity="0.75"/>
+  <circle cx="190" cy="76" r="2.4" fill="#F8FAFC" fill-opacity="0.9"/>
+  <circle cx="203" cy="92" r="1.7" fill="#F8FAFC" fill-opacity="0.75"/>
+</svg>
